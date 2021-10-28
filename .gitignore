@@ -4,3 +4,5 @@ neovim
 plenary.nvim
 
 scratch/dummy_ignored.txt
+config.bat
+node_modules
